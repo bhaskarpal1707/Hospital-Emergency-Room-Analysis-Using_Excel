@@ -8,7 +8,7 @@
 
 ## 📌 Project Overview
 
-This project involves building an interactive and insightful **Hospital Emergency Room (ER) Analysis Dashboard** using **Power BI**. The primary objective is to enhance operational efficiency in the ER by visualizing key performance metrics and trends, helping stakeholders monitor patient flow, service quality, and decision-making effectiveness.
+This project involves building an interactive and insightful **Hospital Emergency Room (ER) Analysis Dashboard** using **Excel**. The primary objective is to enhance operational efficiency in the ER by visualizing key performance metrics and trends, helping stakeholders monitor patient flow, service quality, and decision-making effectiveness.
 
 ---
 
