@@ -91,7 +91,6 @@ These metrics form the core of the dashboard and provide actionable insights:
 - **Microsoft Excel** (Advanced Features)
 - **Power Query**
 - **Power Pivot**
-- **Power BI Desktop**
 
 ---
 
